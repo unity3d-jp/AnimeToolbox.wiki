@@ -1,4 +1,4 @@
-# Installing templates
+# How to Install Templates
 
 Copy the com.unity.template.anime.*.tgz file from the appropriate render pipeline archive to
  <Unity>/Editor/Editor\Data\Resources\PackageManager\ProjectTemplates 
