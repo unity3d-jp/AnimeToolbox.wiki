@@ -9,15 +9,13 @@ All sample projects are confirmed to be working on Unity 2020.3.41f1.
 The Ball Dance Template is an example project that uses VisualCompositor, MaterialSwitch and other features to create an animated scene.
 Please refer to the following documentations to learn more about the project:
 1. [Visual Compositor Setup](https://github.com/unity3d-jp/AnimeToolbox/blob/main/Documentations/BallDance_VisualCompositorSetup_En.pdf)
-1. [PreViz Cinemachine Setup (Japanese only)](https://github.com/unity3d-jp/AnimeToolbox/blob/main/Documentations
+1. [PreViz Cinemachine Setup (Japanese only)](https://github.com/unity3d-jp/AnimeToolbox/blob/main/Documentations) 
 
 ## **MaterialSwitchTemplate**
 
 ![UAT_004](https://user-images.githubusercontent.com/2647923/206105463-465ed43b-ce15-431e-9256-b1348bc08eea.png)
 
 MaterialSwitchTemplate is an example project that uses the MaterialSwitch track and color palette to change a character's color settings to match the 2D background.
-
-(Unity version tested: Unity 2020.3.41f1)
 
 ## **MultiLightsTemplate**
 
