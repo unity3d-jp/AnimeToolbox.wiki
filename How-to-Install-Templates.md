@@ -14,7 +14,7 @@ Templates like **Anime(HDRP)** will now be selectable from the Unity Hub templat
 
 > Note: When creating a project in the Unity Hub on Windows platform, project creation will fail if the project path is over 75 bytes.  
 > As an example, creating a project named “1234567890abcdefghijkl” under `D:\Storage\Unity_Projects\AnimeToolboxTemplate\202106\` will fail.   
-> This issue happens as a side effect of the required manual template installation process, and therefore please be aware of the project name and path when creating a project using Unity Hub templates.
+> This issue happens as a side effect of this manual template installation process, and therefore please be aware of the project name and path when creating a project using Unity Hub templates.
 
 ## Installing the Anime Toolbox template for the first time on a Windows PC 
 
