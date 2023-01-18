@@ -8,11 +8,11 @@ Unity for animation: Creators at Annecy 2022 (from 0:48)
 
 [![Unity for animation: Creators at Annecy 2022](https://img.youtube.com/vi/wOv6Pws8IgM/0.jpg)](https://www.youtube.com/watch?v=wOv6Pws8IgM&t=48s)
 
-# ACTF 2022
+# Animation Creative Technology Forum (ACTF) 2022
 
-2022-3-13 Animation Creative Technology Forum (ACTF) 2022 in TAAF 
+Animation and video production while having fun with Unity real-time engine.
 
-[![Animation Creative Technology Forum (ACTF) 2022 in TAAF](https://img.youtube.com/vi/YrvPpKwjlsw/0.jpg)](https://www.youtube.com/watch?v=YrvPpKwjlsw)
+[![Animation and video production while having fun with Unity real-time engine](https://img.youtube.com/vi/YrvPpKwjlsw/0.jpg)](https://www.youtube.com/watch?v=YrvPpKwjlsw)
 
 # Siggraph Asia 2021
 
