@@ -19,3 +19,15 @@ Animation and video production while having fun with Unity real-time engine. (Ja
 -Unity Anime Toolbox- The key to creating studio quality animation in a real-time engine (Japanese)
 
 [![-Unity Anime Toolbox- The key to creating studio quality animation in a real-time engine](https://img.youtube.com/vi/Ay45tmdqyws/0.jpg)](https://www.youtube.com/watch?v=Ay45tmdqyws)
+
+
+# Quality that can be achieved by Unity's "rapid iteration" video production. Behind the scenes of "SHAMAN KING Funbari Chronicle" promotional video.
+
+[Article at Unity for Pro (in Japanese)](https://forpro.unity3d.jp/case_study/studiogooneys/
+(https://forpro.unity3d.jp/case_study/studiogooneys/))
+
+[![SHAMAN KING Funbari Chronicle](https://img.youtube.com/vi/hNoa5AXS2J8/0.jpg)](https://www.youtube.com/watch?v=hNoa5AXS2J8)
+
+
+
+
