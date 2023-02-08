@@ -1,5 +1,3 @@
-# **Main Packages and Documents**
-
 **Anime Toolbox** provides all the necessary features for animation through Unity's Package Manager.  
 The following Unity packages are included in **Anime Toolbox**. 
 
