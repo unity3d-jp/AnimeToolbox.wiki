@@ -1,6 +1,4 @@
-# How to Install Templates
-
-## Steps
+# Steps
 
 Step:
 1. Download `com.unity.template.anime.*.tgz` archive files, each for each supported render pipeline, from the [Releases page](https://github.com/unity3d-jp/AnimeToolbox/releases).
@@ -12,7 +10,7 @@ Step:
 
 Templates like **Anime(HDRP)** will now be selectable from the Unity Hub template list.
 
-## Installing the Anime Toolbox template for the first time on a Windows PC 
+# Installing the Anime Toolbox template for the first time on a Windows PC 
 
 The Package Manager used for installing packages for **Anime Toolbox** templates may require Git to be installed in the environment. 
 If you are using a Windows PC and do not have Git for Windows, please download and install it from the link below. 
