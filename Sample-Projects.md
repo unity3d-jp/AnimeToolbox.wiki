@@ -1,4 +1,4 @@
-All sample projects are confirmed to be working on **Unity 2020.3.41f1**.
+All sample projects are confirmed to be working on **Unity 2020.3.45f1**.
 
 ## **BallDanceTemplate**
 
