@@ -3,8 +3,8 @@
 Step:
 1. Download `com.unity.template.anime.*.tgz` archive files, each for each supported render pipeline, from the [Releases page](https://github.com/unity3d-jp/AnimeToolbox/releases).
 1. Open `\Editor\Data\Resources\PackageManager\ProjectTemplates` folder inside Unity Editor installation folder.  
-   * On Windows: `C:\Program_Files\Unity\Hub\Editor\<Unity Editor Version>\Editor\Data\Resources\PackageManager\ProjectTemplates`
-   * On Mac: `/Applications/Unity/Hub/Editor/<Unity Editor Version>/Editor/Data/Resources/PackageManager/ProjectTemplates`
+   * Windows: `C:\Program_Files\Unity\Hub\Editor\<Editor Version>\Editor\Data\Resources\PackageManager\ProjectTemplates`
+   * Mac: `/Applications/Unity/Hub/Editor/<Editor Version>/Editor/Data/Resources/PackageManager/ProjectTemplates`
 1. Copy downloaded archive files to the above folder.
 
 ![](https://github.com/unity3d-jp/AnimeToolbox/blob/main/Images/UnityHub.png)
