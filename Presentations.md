@@ -28,8 +28,7 @@ Unity for animation: Creators at Annecy 2022 (from 0:48).
 
 # Quality that can be achieved by Unity's "rapid iteration" video production. Behind the scenes of "SHAMAN KING Funbari Chronicle" promotional video.
 
-[Article at Unity for Pro (in Japanese)](https://forpro.unity3d.jp/case_study/studiogooneys/
-(https://forpro.unity3d.jp/case_study/studiogooneys/)).
+[Case Study Article (in Japanese)](https://unity3d.jp/game/studiogooneys-shamanking/).
 
 [![SHAMAN KING Funbari Chronicle](https://img.youtube.com/vi/hNoa5AXS2J8/0.jpg)](https://www.youtube.com/watch?v=hNoa5AXS2J8)
 
